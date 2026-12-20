@@ -123,7 +123,7 @@ Setup
 
 Update the path in main.py:
 
-SCREENSHOT_DIR = Path(r"C:\Users\YourUser\Pictures\Screenshots")
+SCREENSHOT_DIR = Path.home() / "OneDrive" / "Pictures" / "Screenshots"
 2. Ensure Ollama is running
 
 The analyzer depends on a locally running Ollama instance.
