@@ -4,7 +4,7 @@ import time
 from screenwatch.analyzer import analyze_image
 
 
-SCREENSHOT_DIR = Path(r"C:\Users\abbal\OneDrive\Pictures\Screenshots")
+SCREENSHOT_DIR = Path.home() / "OneDrive" / "Pictures" / "Screenshots"
 POLL_INTERVAL_SECONDS = 2
 
 
